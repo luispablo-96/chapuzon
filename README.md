@@ -1,4 +1,4 @@
-# Agua para Drilococo
+# Water for the Drilococo
 
 Drilococo, un cocodrilo muy limpio, quiere bañarse: cava la tierra y llévale el agua hasta la tina.
 500 niveles en 25 mundos, para celulares y tabletas Android de la 5.0 en adelante.
